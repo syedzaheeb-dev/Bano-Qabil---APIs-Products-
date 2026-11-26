@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="product.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="brand">STORE<span>.</span></div>
+        <a href="index.html" class="back-link">
+            <span class="arrow">&larr;</span>
+            Back to all products
+        </a>
+
+
+        <div class="nav-right">PRODUCT DETAILS</div>
+    </nav>
+
+    <main>
+
+        <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Product</span>
+        </div>
+
+        <section class="first">
+
+            <div class="gallery">
+                <div id="image-container"></div>
+            </div>
+
+            <div class="line"></div>
+
+            <div id="details">
+
+                <div class="product-label">
+                    PRODUCT INFORMATION
+                </div>
+
+                <h2 id="title"></h2>
+
+                <div class="rating-row">
+                    <span class="star">★</span>
+                    <p id="ratings"></p>
+                </div>
+
+                <div class="price-area">
+                    <h3 id="price"></h3>
+                    <span class="price-note">Inclusive product price</span>
+                </div>
+
+                <div class="category-box">
+                    <span class="category-heading">CATEGORY</span>
+                    <p id="category"></p>
+                </div>
+
+
+                <a href="index.html" class="explore-btn">
+                    EXPLORE ALL PRODUCTS
+                    <span>&rarr;</span>
+                </a>
+            </div>
+
+        </section>
+
+        <section class="second">
+
+            <div class="description-top">
+                <h3 id="description-heading">About this product</h3>
+            </div>
+
+            <p id="description"></p>
+
+        </section>
+
+        <footer>
+            <span>STORE.</span>
+            <span>PRODUCT DETAILS</span>
+        </footer>
+
+    </main>
+
+    <script src="product.js"></script>
+
+</body>
+
+</html>
